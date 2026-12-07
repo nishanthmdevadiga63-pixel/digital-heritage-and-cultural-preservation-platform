@@ -1,0 +1,35 @@
+.page { padding: 56px 0 8px; }
+.sheet { width: min(100% - 2 * var(--gutter), 860px); margin-inline: auto; }
+.sheet h1 { margin: 6px 0 20px; font-size: clamp(2.75rem, 5vw, 4rem); }
+.sheet h2 { margin: 56px 0 14px; font-size: clamp(1.75rem, 2.6vw, 2.25rem); }
+.sheet p, .sheet ul { max-width: 32em; color: var(--ink-soft); }
+.sheet .kicker { color: var(--laterite); }
+.sheet > h1 + p { max-width: 36em; color: var(--ink); font: 400 1.375rem/1.5 var(--serif); }
+.sheet p + p { margin-top: 14px; }
+.sheet ul { padding-left: 20px; }
+.sheet li { margin-bottom: 6px; overflow-wrap: anywhere; }
+.sheet dt { margin-top: 14px; font-weight: 600; }
+.sheet dd { color: var(--muted); }
+.records { margin-top: 28px; overflow: hidden; border-radius: var(--radius); background: var(--limestone); }
+.sheet table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; }
+.sheet th, .sheet td { padding: 16px 18px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+.sheet thead th { color: var(--muted); font-weight: 500; font-size: 0.875rem; }
+.sheet tbody tr:last-child th, .sheet tbody tr:last-child td { border-bottom: 0; }
+.sheet tbody th { font-weight: 600; }
+.detail { display: block; margin-top: 4px; color: var(--muted); }
+.note { margin-top: 18px; color: var(--muted) !important; }
+.figures { display: flex; flex-wrap: wrap; gap: 10px; margin: 24px 0 8px; }
+.figures span { padding: 8px 16px; border-radius: var(--pill); background: var(--limestone); font-weight: 500; }
+.figures strong { color: var(--laterite); font-variant-numeric: lining-nums; }
+.faq { margin-top: 8px; display: grid; gap: 10px; }
+.faq details { border-radius: var(--radius-sm); background: var(--limestone); }
+.faq summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 22px; font-weight: 600; font-size: 1.0625rem; cursor: pointer; list-style: none; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: ''; flex: none; width: 10px; height: 10px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg); transition: transform 0.25s var(--ease-out); }
+.faq details[open] summary::after { transform: rotate(-135deg); }
+.faq details > p { padding: 0 22px 20px; }
+@media (max-width: 760px) {
+  .sheet table, .sheet tbody, .sheet tr, .sheet th, .sheet td { display: block; }
+  .sheet thead { display: none; }
+  .sheet td::before { content: attr(data-label); display: block; color: var(--muted); font-size: 0.8125rem; }
+}

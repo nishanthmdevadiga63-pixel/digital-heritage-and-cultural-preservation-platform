@@ -1,0 +1,132 @@
+### Requests you can send from VS Code with the "REST Client" extension.
+### Admin requests read the login from backend/.env.
+@api = http://localhost:8080/api
+@auth = Basic {{$dotenv ADMIN_USERNAME}} {{$dotenv ADMIN_PASSWORD}}
+
+### Is the server up?
+GET {{api}}/health
+
+### First page of places
+GET {{api}}/places
+
+### Search and filter
+GET {{api}}/places?q=temple&district=hassan&dynasty=hoysala&sort=oldest&page=1&size=12
+
+### One place, and what is near it
+GET {{api}}/places/gol-gumbaz
+GET {{api}}/places/gol-gumbaz/nearby?radiusKm=40
+
+### Places near a point (Hampi)
+GET {{api}}/places/near?lat=15.335&lon=76.46&radiusKm=20
+
+### Everything the filters need
+GET {{api}}/lookups
+
+### A district and a dynasty
+GET {{api}}/districts/vijayapura
+GET {{api}}/dynasties/hoysala
+
+### Check the admin login
+GET {{api}}/admin/me
+Authorization: {{auth}}
+
+### Record what you saw. Replace the note, rating, date and observer with real ones.
+### item: Cleanliness | Maintenance | Visitor facilities | Problems seen
+POST {{api}}/admin/places/chamundi-betta/observations
+Authorization: {{auth}}
+Content-Type: application/json
+
+{
+  "item": "Cleanliness",
+  "note": "REPLACE with what you actually saw",
+  "rating": 3,
+  "observedOn": "2026-11-14",
+  "observer": "REPLACE with the observer's name"
+}
+
+### Correct an observation (use its id from the place)
+PUT {{api}}/admin/observations/1
+Authorization: {{auth}}
+Content-Type: application/json
+
+{
+  "item": "Cleanliness",
+  "note": "Corrected note",
+  "rating": 3,
+  "observedOn": "2026-11-14",
+  "observer": "Observer name"
+}
+
+### Delete an observation
+DELETE {{api}}/admin/observations/1
+Authorization: {{auth}}
+
+### Add a survey question. type: CHOICE (needs options) | RATING | TEXT
+POST {{api}}/admin/places/mysore-palace/survey/questions
+Authorization: {{auth}}
+Content-Type: application/json
+
+{
+  "prompt": "REPLACE with your questionnaire question",
+  "type": "CHOICE",
+  "options": ["Yes", "No"]
+}
+
+### Questions for a place
+GET {{api}}/places/mysore-palace/survey
+
+### Submit answers. respondentType: LOCAL_PERSON | VISITOR | GUIDE_OR_SHOPKEEPER | AUTHORITY | OTHER
+POST {{api}}/places/mysore-palace/survey/responses
+Content-Type: application/json
+
+{
+  "respondentType": "VISITOR",
+  "answers": [{ "questionId": 1, "value": "Yes" }]
+}
+
+### Results with percentages
+GET {{api}}/places/mysore-palace/survey/results
+
+### Download all answers (back this file up regularly)
+GET {{api}}/admin/survey/export.csv
+Authorization: {{auth}}
+
+### Delete one spam response
+DELETE {{api}}/admin/survey/responses/1
+Authorization: {{auth}}
+
+### Delete a question and its answers
+DELETE {{api}}/admin/survey/questions/1?deleteAnswers=true
+Authorization: {{auth}}
+
+### Ids for districtId, categoryId, eraId and dynasties come from GET /api/lookups.
+### Add a new place. To change an existing one, send the same shape with PUT /admin/places/{id}.
+POST {{api}}/admin/places
+Authorization: {{auth}}
+Content-Type: application/json
+
+{
+  "id": "new-place-id",
+  "name": "Place name",
+  "nameKn": "ಸ್ಥಳದ ಹೆಸರು",
+  "categoryId": "temple",
+  "districtId": "hassan",
+  "dynasties": ["hoysala"],
+  "eraId": "medieval",
+  "periodLabel": "12th century",
+  "builtFrom": 1150,
+  "protection": "NOT_STATED",
+  "town": "Nearest town",
+  "summary": "One or two sentences.",
+  "architecture": "Description.",
+  "coordinates": { "lat": 13.0, "lon": 76.0 },
+  "visit": { "verified": false, "note": "Timings not yet sourced." },
+  "history": [{ "when": "1500", "text": "What happened." }],
+  "culture": ["A cultural note."],
+  "images": [{ "file": "https://example.org/photo.jpg", "author": "Name", "licence": "CC BY-SA 4.0", "source": "https://example.org/page" }],
+  "sources": [{ "title": "Source title", "url": "https://example.org", "accessed": "2026-11-28" }]
+}
+
+### Delete a place and everything recorded for it
+DELETE {{api}}/admin/places/new-place-id
+Authorization: {{auth}}

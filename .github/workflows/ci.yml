@@ -1,0 +1,44 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  backend:
+    name: API tests
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '25'
+          cache: maven
+      # Testcontainers starts a throwaway PostgreSQL with the runner's Docker and applies every migration.
+      - run: sh ./mvnw -B verify
+
+  frontend:
+    name: Website build
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+      - run: npm run build
+      # The offline copy must be present and well formed, or the site has nothing to show while the API sleeps.
+      - run: node -e "const c=require('./public/data/catalogue.json'); if(!c.places?.length) process.exit(1); console.log(c.places.length + ' places in the offline copy')"

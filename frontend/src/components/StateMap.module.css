@@ -1,0 +1,13 @@
+.map { display: block; width: 100%; height: auto; overflow: visible; }
+.land { stroke-width: 1.2; stroke-linejoin: round; }
+.light .land { fill: #fff; stroke: #c9c5bb; }
+.dark .land { fill: rgb(255 255 255 / 0.08); stroke: rgb(255 255 255 / 0.5); }
+.dot { transition: r 0.25s var(--ease-out); }
+.light .dot { fill: var(--laterite); fill-opacity: 0.85; }
+.dark .dot { fill: var(--turmeric); }
+.halo { fill: transparent; stroke: transparent; stroke-width: 2; }
+.map a { cursor: pointer; outline: none; }
+.map a:hover .dot, .map a:focus-visible .dot, .on .dot { fill: var(--ink); fill-opacity: 1; }
+.dark a:hover .dot, .dark a:focus-visible .dot, .dark .on .dot { fill: #fff; }
+.map a:hover .halo, .map a:focus-visible .halo, .on .halo { stroke: var(--ink); }
+.dark a:hover .halo, .dark a:focus-visible .halo, .dark .on .halo { stroke: #fff; }

@@ -1,0 +1,43 @@
+.page { padding-bottom: 8px; }
+.intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(200px, 280px); align-items: center; gap: 40px; padding-top: 56px; }
+.introWide { grid-template-columns: minmax(0, 1fr); }
+.intro h1 { margin: 6px 0 12px; font-size: clamp(2.75rem, 5vw, 4rem); }
+.intro p:not(:global(.kicker)) { max-width: 52ch; color: var(--muted); font-size: 1.125rem; }
+.introMap { width: 100%; max-width: 280px; justify-self: end; }
+.kn { color: var(--laterite); font: 500 1.0625rem var(--sans); }
+
+.group { padding-top: 72px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px; list-style: none; }
+.card { position: relative; display: block; aspect-ratio: 4 / 3.2; overflow: hidden; border-radius: var(--radius); color: #fff; text-decoration: none; background: var(--ink-soft); box-shadow: var(--shadow); transition: transform 0.4s var(--ease-out), box-shadow 0.4s var(--ease-out); }
+.card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lift); }
+.card img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.8s var(--ease-out); }
+.card:hover img { transform: scale(1.05); }
+.card::after { content: ''; position: absolute; inset: 25% 0 0; background: linear-gradient(transparent, rgb(0 0 0 / 0.8)); }
+.cardText { position: absolute; inset: auto 0 0; z-index: 1; display: grid; gap: 2px; padding: 18px 20px; }
+.cardKn { color: var(--turmeric); font-weight: 500; font-size: 0.9375rem; }
+.cardTitle { font: 400 1.5rem/1.15 var(--serif); }
+.cardMeta { color: rgb(255 255 255 / 0.78); font-size: 0.875rem; }
+
+
+/* Photo hero for one district or dynasty */
+.hero { position: relative; display: flex; align-items: flex-end; min-height: max(520px, 72svh); padding: 140px 0 48px; overflow: hidden; color: #fff; background: var(--night); }
+.heroPlaceholder { min-height: max(520px, 72svh); background: var(--night); }
+.heroImage { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; animation: settle 9s linear both; }
+@keyframes settle { from { transform: scale(1.06); } }
+.hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(rgb(0 0 0 / 0.5), transparent 24%, transparent 30%, rgb(0 0 0 / 0.74)), linear-gradient(90deg, rgb(0 0 0 / 0.45), transparent 60%); }
+.heroBody { position: relative; z-index: 1; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 28px; }
+.heroBody nav { margin-bottom: 22px; }
+.heroBody h1 { margin: 6px 0 10px; font-size: clamp(2.75rem, 5.6vw, 4.75rem); line-height: 1.02; }
+.heroLine { max-width: 52ch; color: rgb(255 255 255 / 0.86); font-size: 1.125rem; }
+.heroCard { display: grid; gap: 4px; width: min(100%, 340px); padding: 22px; }
+.heroCardTitle { font: 400 1.625rem/1.15 var(--serif); }
+.heroCardSmall { margin-top: 8px; color: rgb(255 255 255 / 0.65); font-size: 0.8125rem; }
+.heroCard a { color: inherit; }
+
+.listing { padding-top: 64px; }
+
+@media (max-width: 760px) {
+  .intro { grid-template-columns: minmax(0, 1fr); }
+  .introMap { justify-self: center; max-width: 220px; }
+  .heroCard { width: 100%; }
+}

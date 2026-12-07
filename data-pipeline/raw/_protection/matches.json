@@ -1,0 +1,789 @@
+{
+ "Aihole": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-D41",
+   "N-KA-D42",
+   "N-KA-D48",
+   "N-KA-D51",
+   "N-KA-D52",
+   "N-KA-D53",
+   "N-KA-D54",
+   "N-KA-D57",
+   "N-KA-D58",
+   "N-KA-D59",
+   "N-KA-D60",
+   "N-KA-D61",
+   "N-KA-D63",
+   "N-KA-D64",
+   "N-KA-D65",
+   "N-KA-D66",
+   "N-KA-D67",
+   "N-KA-D68",
+   "N-KA-D69",
+   "N-KA-D70",
+   "N-KA-D71",
+   "N-KA-D72",
+   "N-KA-D73",
+   "N-KA-D74",
+   "N-KA-D75",
+   "N-KA-D77",
+   "N-KA-D79",
+   "N-KA-D82",
+   "N-KA-D83",
+   "N-KA-D84",
+   "N-KA-D85",
+   "N-KA-D86",
+   "N-KA-D87",
+   "N-KA-D88",
+   "N-KA-D90",
+   "N-KA-D93",
+   "N-KA-D94",
+   "N-KA-D96",
+   "N-KA-D97",
+   "N-KA-D98",
+   "N-KA-D99"
+  ],
+  "list": "List of Monuments of National Importance in Bagalkot and Bijapur district, Karnataka",
+  "revid": 1371586124,
+  "description": "Ambigergudi (1)"
+ },
+ "Badami cave temples": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-D108",
+   "N-KA-D116"
+  ],
+  "list": "List of Monuments of National Importance in Bagalkot and Bijapur district, Karnataka",
+  "revid": 1371586124,
+  "description": "Shaiva,Vaishnava &amp Jaina caves"
+ },
+ "Badami Shivalaya": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-D112",
+   "N-KA-D113",
+   "N-KA-D114"
+  ],
+  "list": "List of Monuments of National Importance in Bagalkot and Bijapur district, Karnataka",
+  "revid": 1371586124,
+  "description": "Southern fort & the old gun."
+ },
+ "Bahmani Tombs": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-D37"
+  ],
+  "list": "List of Monuments of National Importance in Bidar district",
+  "revid": 1388024224,
+  "description": "Bahmani Tombs"
+ },
+ "Balligavi": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B168"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Kedaresvara Temple"
+ },
+ "Banashankari Amma Temple": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-D194"
+  ],
+  "list": "List of Monuments of National Importance in Bagalkot and Bijapur district, Karnataka",
+  "revid": 1371586124,
+  "description": "Tank with colonades at Banashankari temple"
+ },
+ "Banavasi": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-D263",
+   "N-KA-D264",
+   "N-KA-D265"
+  ],
+  "list": "List of Monuments of National Importance in Uttara Kannada district",
+  "revid": 1311697165,
+  "description": "Carved bed-stead of stone in a small chamber in the south side of compound of Madhukesvara temple"
+ },
+ "Bangalore Fort": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B1"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Old Dungeon Fort & Gates"
+ },
+ "Bara Kaman": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-D126"
+  ],
+  "list": "List of Monuments of National Importance in Bagalkot and Bijapur district, Karnataka",
+  "revid": 1371586124,
+  "description": "Ali II Rouza (Bara Kaman)"
+ },
+ "Barid Shahi tombs": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-D38"
+  ],
+  "list": "List of Monuments of National Importance in Bidar district",
+  "revid": 1388024224,
+  "description": "Barid Shahi tombs"
+ },
+ "Bhoganandishwara Temple": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B134"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Bhoganandishwara Temple"
+ },
+ "Bhutanatha group of temples, Badami": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-D105"
+  ],
+  "list": "List of Monuments of National Importance in Bagalkot and Bijapur district, Karnataka",
+  "revid": 1371586124,
+  "description": "Bhutanatha group of temples on the east margin of the tank"
+ },
+ "Bidar Fort": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-D39"
+  ],
+  "list": "List of Monuments of National Importance in Bidar district",
+  "revid": 1388024224,
+  "description": "Bidar Fort"
+ },
+ "Bijapur Fort": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-D131",
+   "N-KA-D139",
+   "N-KA-D160"
+  ],
+  "list": "List of Monuments of National Importance in Bagalkot and Bijapur district, Karnataka",
+  "revid": 1371586124,
+  "description": "Asar mahal"
+ },
+ "Brahma Jinalaya, Lakkundi": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-D244"
+  ],
+  "list": "List of Monuments of National Importance in Dharwad district",
+  "revid": 1311496802,
+  "description": "Brahma Jinalaya, Lakkundi"
+ },
+ "Chandragupta basadi": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B123"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Chandragupta Basadi"
+ },
+ "Chandramauleshwara Temple, Unkal": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-D255"
+  ],
+  "list": "List of Monuments of National Importance in Dharwad district",
+  "revid": 1311496802,
+  "description": "Chandramouleshwara Temple"
+ },
+ "Chaturmukha Basadi, Karkala": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B200"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Chaturmukha Basadi, Karkala"
+ },
+ "Cheluvanarayana Swamy Temple": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B142"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Narayanaswamy Temple"
+ },
+ "Chennakeshava Temple, Aralaguppe": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B193"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Channigaraya Temple"
+ },
+ "Chennakeshava Temple, Belur": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B109"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Kesava Temple and Inscriptions"
+ },
+ "Daria Daulat Bagh": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B147"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Daria Daulat Bagh"
+ },
+ "Devanahalli Fort": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B4"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Devanahalli Fort"
+ },
+ "Dodda Basavana Gudi": {
+  "status": "STATE_PROTECTED",
+  "numbers": [
+   "S-KA-42"
+  ],
+  "list": "List of State Protected Monuments in Karnataka",
+  "revid": 1381840193,
+  "description": "Dodda Basavana Gudi"
+ },
+ "Doddabasappa Temple": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-D231"
+  ],
+  "list": "List of Monuments of National Importance in Dharwad district",
+  "revid": 1311496802,
+  "description": "Doddabasappa Temple"
+ },
+ "Durga temple, Aihole": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-D41",
+   "N-KA-D42",
+   "N-KA-D48",
+   "N-KA-D51",
+   "N-KA-D52",
+   "N-KA-D53",
+   "N-KA-D57",
+   "N-KA-D58",
+   "N-KA-D59",
+   "N-KA-D60",
+   "N-KA-D61",
+   "N-KA-D63",
+   "N-KA-D64",
+   "N-KA-D65",
+   "N-KA-D66",
+   "N-KA-D67",
+   "N-KA-D69",
+   "N-KA-D70",
+   "N-KA-D71",
+   "N-KA-D72",
+   "N-KA-D73",
+   "N-KA-D74",
+   "N-KA-D75",
+   "N-KA-D77",
+   "N-KA-D79",
+   "N-KA-D81",
+   "N-KA-D82",
+   "N-KA-D83",
+   "N-KA-D84",
+   "N-KA-D85",
+   "N-KA-D86",
+   "N-KA-D87",
+   "N-KA-D88",
+   "N-KA-D90",
+   "N-KA-D93",
+   "N-KA-D96",
+   "N-KA-D97",
+   "N-KA-D98",
+   "N-KA-D99"
+  ],
+  "list": "List of Monuments of National Importance in Bagalkot and Bijapur district, Karnataka",
+  "revid": 1371586124,
+  "description": "Ambigergudi (1)"
+ },
+ "Gagan Mahal": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-D139",
+   "N-KA-D174",
+   "N-KA-D177"
+  ],
+  "list": "List of Monuments of National Importance in Bagalkot and Bijapur district, Karnataka",
+  "revid": 1371586124,
+  "description": "Gagan Mahal"
+ },
+ "Gavi Gangadhareshwara Temple": {
+  "status": "STATE_PROTECTED",
+  "numbers": [
+   "S-KA-41"
+  ],
+  "list": "List of State Protected Monuments in Karnataka",
+  "revid": 1381840193,
+  "description": "Gavi Gangadhareshwara Temple"
+ },
+ "Gol Gumbaz": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-D142"
+  ],
+  "list": "List of Monuments of National Importance in Bagalkot and Bijapur district, Karnataka",
+  "revid": 1371586124,
+  "description": "Gol Gumbaz"
+ },
+ "Gommateshwara statue, Karkala": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B201"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Gommateshwara statue, Karkala"
+ },
+ "Gommateshwara statue": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B125"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Gommateshwara statue"
+ },
+ "Gulbarga Fort": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-D257"
+  ],
+  "list": "List of Monuments of National Importance in Kalaburagi district",
+  "revid": 1311658247,
+  "description": "Gulbarga fort and great mosque in it"
+ },
+ "Gumbaz, Srirangapatna": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B148"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Gumbaj containing tomb of Tipu Sultan"
+ },
+ "Haft Gumbaz": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-D258"
+  ],
+  "list": "List of Monuments of National Importance in Kalaburagi district",
+  "revid": 1311658247,
+  "description": "Haft Gumbad (Tombs of Firozshah)"
+ },
+ "Halasi": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-D36"
+  ],
+  "list": "List of Monuments of National Importance in Belgaum district",
+  "revid": 1307938840,
+  "description": "Group of temples at Halasi, (Suvarneshvara Temple, Rameshwar Temple, Kalameshvara Temple and Bhu-Varaha Temple)"
+ },
+ "Hampi": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B13",
+   "N-KA-B14",
+   "N-KA-B17",
+   "N-KA-B205"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Group of Jain Temples on the Hemakuta hill"
+ },
+ "Hire Benakal": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-D294"
+  ],
+  "list": "List of Monuments of National Importance in Raichur district",
+  "revid": 1311708068,
+  "description": "Pre-historic site"
+ },
+ "Hoysaleswara Temple": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B112"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Hoysaleswara Temple"
+ },
+ "Ibrahim Rauza": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-D157"
+  ],
+  "list": "List of Monuments of National Importance in Bagalkot and Bijapur district, Karnataka",
+  "revid": 1371586124,
+  "description": "Ibrahim Rauza"
+ },
+ "Jama Mosque, Bijapur": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-D155"
+  ],
+  "list": "List of Monuments of National Importance in Bagalkot and Bijapur district, Karnataka",
+  "revid": 1371586124,
+  "description": "Jumma Masjid"
+ },
+ "Jamalabad": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B192"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Jamalabad Fort"
+ },
+ "Kalleshwara Temple, Hire Hadagali": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B18"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Kalleshwara Temple, Hire Hadagali"
+ },
+ "Kamala Narayana Temple": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-D10"
+  ],
+  "list": "List of Monuments of National Importance in Belgaum district",
+  "revid": 1307938840,
+  "description": "Temple known as Kamala Narayana Temple Bastigudi with 4 Kadamba inscription, two of which are dated ''Kali Yuga'' 4275 (1174 A.D.)"
+ },
+ "Kanaganahalli": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-D261"
+  ],
+  "list": "List of Monuments of National Importance in Kalaburagi district",
+  "revid": 1311658247,
+  "description": "Ancient excavated site remains of Buddhist Stupa"
+ },
+ "Kavaledurga Fort": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B174"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Kavaledurga Fort"
+ },
+ "Kedareshvara Temple, Balligavi": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B168"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Kedaresvara Temple"
+ },
+ "Kedareshwara Temple, Halebidu": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B113"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Kedaresvara Temple"
+ },
+ "Keladi": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B175"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Rameswara Temple"
+ },
+ "Kolaramma": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B131"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Kolaramma Temple"
+ },
+ "Krauncha Giri": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B58"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Parvati & Kartikeya Temples"
+ },
+ "Lakkundi": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-D245",
+   "N-KA-D246",
+   "N-KA-D250"
+  ],
+  "list": "List of Monuments of National Importance in Dharwad district",
+  "revid": 1311496802,
+  "description": "Kasivisvesvara Temple"
+ },
+ "Lakshmi Devi Temple, Doddagaddavalli": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B110"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Lakshmi Devi Temple"
+ },
+ "Lakshmi Narasimha Temple, Nuggehalli": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B120"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Lakshminarasimha Temple"
+ },
+ "Lakshminarayana Temple, Hosaholalu": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B139"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Lakshminarayana Temple"
+ },
+ "Lotus Mahal": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B37"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Lotus Mahal Pavilion"
+ },
+ "Mahadeva Temple, Itagi": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-D295"
+  ],
+  "list": "List of Monuments of National Importance in Raichur district",
+  "revid": 1311708068,
+  "description": "Mahadev temple"
+ },
+ "Mahmud Gawan Madrasa": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-D40"
+  ],
+  "list": "List of Monuments of National Importance in Bidar district",
+  "revid": 1388024224,
+  "description": "Madarsa Mahmud Gawan"
+ },
+ "Mallikarjuna Temple, Basaralu": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B137"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Mallikarjuna Temple"
+ },
+ "Mangaladevi Temple": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B191"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Mangaladevi Temple"
+ },
+ "Manjarabad Fort": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B118"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Manjarabad Fort and Dungeons"
+ },
+ "Maski": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-D299"
+  ],
+  "list": "List of Monuments of National Importance in Raichur district",
+  "revid": 1311708068,
+  "description": "Rock edicts of Ashoka"
+ },
+ "Mirjan Fort": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-D286"
+  ],
+  "list": "List of Monuments of National Importance in Uttara Kannada district",
+  "revid": 1311697165,
+  "description": "Mirjan Fort"
+ },
+ "Nagareshvara Temple, Bankapura": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-D228"
+  ],
+  "list": "List of Monuments of National Importance in Dharwad district",
+  "revid": 1311496802,
+  "description": "Nagaresvara temple or Aravattu Kambadagudi"
+ },
+ "Panchalingeshwara Temple, Govindanahalli": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B138"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Panchlingesvara Temple"
+ },
+ "Pattadakal": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-D209",
+   "N-KA-D211",
+   "N-KA-D212",
+   "N-KA-D213",
+   "N-KA-D214",
+   "N-KA-D215",
+   "N-KA-D216",
+   "N-KA-D218",
+   "N-KA-D219",
+   "N-KA-D220"
+  ],
+  "list": "List of Monuments of National Importance in Bagalkot and Bijapur district, Karnataka",
+  "revid": 1371586124,
+  "description": "Chandrashekara temple near Sangamesvara temple"
+ },
+ "Ranganathaswamy Temple, Srirangapatna": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B146",
+   "N-KA-B152",
+   "N-KA-B153"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Colonel Bailey's Dungeon"
+ },
+ "Siddhesvara Temple": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-D242"
+  ],
+  "list": "List of Monuments of National Importance in Dharwad district",
+  "revid": 1311496802,
+  "description": "Siddhesvara Temple"
+ },
+ "Someshwara Temple, Kolar": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B132"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Somesvara Temple"
+ },
+ "Srikanteshwara Temple, Nanjangud": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B159"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Sri Srikanteshvara Temple"
+ },
+ "Sringeri Sharada Peetham": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B86"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Vidyasankara Temple"
+ },
+ "Tarakeshwara Temple, Hangal": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-D238"
+  ],
+  "list": "List of Monuments of National Importance in Dharwad district",
+  "revid": 1311496802,
+  "description": "Tarakesvara temple"
+ },
+ "Tipu Sultan's Summer Palace": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B2"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Tipu Sultan's Palace"
+ },
+ "Trikuteshwara Temple, Gadag": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-D234"
+  ],
+  "list": "List of Monuments of National Importance in Dharwad district",
+  "revid": 1311496802,
+  "description": "Saraswati temple"
+ },
+ "Udupi Sri Krishna Matha": {
+  "status": "STATE_PROTECTED",
+  "numbers": [
+   "S-KA-692"
+  ],
+  "list": "List of State Protected Monuments in Karnataka Part II",
+  "revid": 1322708853,
+  "description": "Parasu Teertha, Sri Krishna Temple with kanakana kindi."
+ },
+ "Veera Narayana Temple, Belavadi": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B85"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Viranarayana Temple"
+ },
+ "Virupaksha Temple, Hampi": {
+  "status": "ASI_NATIONAL",
+  "numbers": [
+   "N-KA-B17"
+  ],
+  "list": "List of Monuments of National Importance in Bangalore circle",
+  "revid": 1338625047,
+  "description": "Virupaksha Temple"
+ }
+}

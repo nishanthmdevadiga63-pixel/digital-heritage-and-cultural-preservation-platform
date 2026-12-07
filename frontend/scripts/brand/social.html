@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><style>
+  @font-face { font-family: 'Anek Kannada Variable'; src: url('../../node_modules/@fontsource-variable/anek-kannada/files/anek-kannada-latin-wdth-normal.woff2') format('woff2'); font-weight: 100 800; font-stretch: 75% 125%; }
+  @font-face { font-family: 'Anek Kannada Variable'; src: url('../../node_modules/@fontsource-variable/anek-kannada/files/anek-kannada-kannada-wdth-normal.woff2') format('woff2'); font-weight: 100 800; font-stretch: 75% 125%; unicode-range: U+0C80-0CFF, U+200C-200D; }
+  @font-face { font-family: 'Tiro Kannada'; src: url('../../node_modules/@fontsource/tiro-kannada/files/tiro-kannada-latin-400-normal.woff2') format('woff2'); }
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+  body { display: flex; flex-direction: column; background: #1f2d2b; color: #f4f6f0; }
+  .beads { height: 24px; background: #1f2d2b url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='24' fill='none' stroke='%23f0b323' stroke-width='1.4'%3E%3Cpath d='M0 2H44M0 22H44M4 19C4 9 11 6 14 5C17 6 24 9 24 19M9 19C9 13 12 10 14 9C16 10 19 13 19 19'/%3E%3Ccircle cx='34' cy='12' r='5'/%3E%3Ccircle cx='34' cy='12' r='1.5'/%3E%3C/svg%3E") repeat-x; }
+  main { flex: 1; display: flex; align-items: center; gap: 64px; padding: 0 80px; }
+  svg.mark { flex: none; width: 210px; height: 210px; }
+  .kn { margin: 0; color: #f0b323; font: 700 86px/1.25 'Anek Kannada Variable', sans-serif; font-stretch: 82%; }
+  h1 { margin: 4px 0 18px; font: 700 54px/1.08 'Anek Kannada Variable', sans-serif; font-stretch: 115%; letter-spacing: -0.01em; }
+  p { margin: 0; max-width: 34ch; color: #c9d1c7; font: 28px/1.4 'Tiro Kannada', serif; }
+  .steps { height: 12px; background: #c9d1c7 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='12' fill='none' stroke='%231f2d2b' stroke-width='1.4'%3E%3Cpath d='M0 11H4V6H8V1H16V6H20V11H24'/%3E%3C/svg%3E") repeat-x; }
+  footer { height: 44px; background: #c9d1c7; }
+</style></head>
+<body>
+  <div class="beads"></div>
+  <main>
+    <svg class="mark" viewBox="0 0 32 32"><path d="M16 4 28 16 16 28 4 16Z" fill="none" stroke="#f0b323" stroke-width="1.6"/><path d="M16 11 21 16 16 21 11 16Z" fill="#f0b323"/></svg>
+    <div>
+      <p class="kn" lang="kn">ಕರ್ನಾಟಕ ಪರಂಪರೆ</p>
+      <h1>Digital Heritage Preservation Platform</h1>
+      <p>History, culture, condition and location of historical places across Karnataka.</p>
+    </div>
+  </main>
+  <div class="steps"></div>
+  <footer></footer>
+</body></html>

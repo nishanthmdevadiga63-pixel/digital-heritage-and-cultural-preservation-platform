@@ -1,0 +1,23 @@
+.group { border: 0; min-width: 0; }
+.group legend { margin-bottom: 8px; color: var(--muted); font-size: 0.875rem; font-weight: 500; }
+.row { display: flex; flex-wrap: wrap; gap: 6px; }
+.row button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 5px 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--pill);
+  background: #fff;
+  font-weight: 500;
+  font-size: 0.9375rem;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+}
+.row button:hover:not(:disabled) { border-color: var(--ink); }
+.row button[aria-pressed='true'] { background: var(--ink); border-color: var(--ink); color: #fff; }
+.row button:disabled { opacity: 0.4; cursor: not-allowed; }
+.row button span { color: var(--muted); font-size: 0.8125rem; font-variant-numeric: tabular-nums; }
+.row button[aria-pressed='true'] span { color: rgb(255 255 255 / 0.7); }
+.row .more { border-style: dashed; color: var(--laterite); }

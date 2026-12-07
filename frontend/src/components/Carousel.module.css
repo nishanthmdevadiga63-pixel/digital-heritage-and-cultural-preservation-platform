@@ -1,0 +1,22 @@
+.carousel { padding: 88px 0 8px; }
+.head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 16px 32px; margin-bottom: 28px; }
+.head h2 { font-size: clamp(2rem, 3.4vw, 2.75rem); }
+.head p { margin-top: 8px; max-width: 48ch; color: var(--muted); }
+:global(.onDark) .head p { color: rgb(255 255 255 / 0.7); }
+.controls { display: flex; align-items: center; gap: 10px; }
+.controls > a { margin-right: 10px; font-weight: 600; }
+.track {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: clamp(250px, 24vw, 330px);
+  gap: 24px;
+  padding: 8px max(var(--gutter), calc((100% - var(--max)) / 2)) 28px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: max(var(--gutter), calc((100% - var(--max)) / 2));
+  scrollbar-width: none;
+  list-style: none;
+}
+.track::-webkit-scrollbar { display: none; }
+.track > li { scroll-snap-align: start; }
+@media (max-width: 640px) { .controls button { display: none; } .track { grid-auto-columns: 78vw; } }

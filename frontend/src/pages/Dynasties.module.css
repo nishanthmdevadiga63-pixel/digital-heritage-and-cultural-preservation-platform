@@ -1,0 +1,49 @@
+.page { padding-bottom: 8px; }
+
+.intro { padding-top: 56px; }
+.intro h1 { margin: 6px 0 12px; font-size: clamp(2.75rem, 5vw, 4rem); }
+.intro p:not(:global(.kicker)) { max-width: 34em; color: var(--muted); font-size: 1.125rem; }
+
+/* Ages to jump to: one row of pills that stays under the header */
+.jump { position: sticky; top: 84px; z-index: 10; margin-top: 32px; padding: 12px 0; background: rgb(255 255 255 / 0.92); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+.jump ol { display: flex; gap: 8px; overflow-x: auto; list-style: none; scrollbar-width: none; }
+.jump ol::-webkit-scrollbar { display: none; }
+.jump a { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 8px 18px 8px 10px; border-radius: var(--pill); background: var(--limestone); font-weight: 600; white-space: nowrap; text-decoration: none; transition: background-color 0.2s var(--ease-out), color 0.2s var(--ease-out); }
+.jump a span { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: #fff; color: var(--laterite); font-size: 0.8125rem; font-variant-numeric: tabular-nums; }
+.jump a:hover { background: var(--ink); color: #fff; }
+.jump a:hover span { background: rgb(255 255 255 / 0.15); color: var(--turmeric); }
+
+/* One chapter per age: the age on the left, its dynasties on the right */
+.chapter { display: grid; grid-template-columns: minmax(220px, 300px) minmax(0, 1fr); gap: 28px 48px; padding-top: 72px; scroll-margin-top: 160px; }
+.chapterHead { align-self: start; position: sticky; top: 176px; }
+.number { display: block; color: var(--laterite); font: 400 3.5rem/1 var(--serif); font-variant-numeric: lining-nums; }
+.chapterHead h2 { margin-top: 10px; font-size: clamp(1.75rem, 2.6vw, 2.25rem); }
+.years { margin-top: 8px; font-weight: 600; font-variant-numeric: lining-nums; }
+.about { margin-top: 10px; color: var(--muted); }
+.count { display: inline-block; margin-top: 16px; padding: 4px 14px; border-radius: var(--pill); background: var(--limestone); font-size: 0.875rem; font-weight: 600; }
+
+/* Dynasty card: photograph above, every word inside the card below */
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 20px; list-style: none; }
+.card { display: flex; flex-direction: column; height: 100%; overflow: hidden; border-radius: var(--radius); background: var(--limestone); text-decoration: none; transition: transform 0.35s var(--ease-out), box-shadow 0.35s var(--ease-out); }
+.card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lift); }
+.photo { position: relative; display: block; aspect-ratio: 4 / 3; overflow: hidden; background: var(--limestone-deep); }
+.photo img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.8s var(--ease-out); }
+.card:hover .photo img { transform: scale(1.05); }
+.places { position: absolute; left: 12px; top: 12px; padding: 4px 12px; border-radius: var(--pill); background: rgb(22 24 26 / 0.62); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); color: #fff; font-size: 0.8125rem; font-weight: 600; }
+.body { display: grid; gap: 2px; padding: 16px 18px 20px; min-width: 0; }
+.kn { color: var(--laterite); font-weight: 500; font-size: 0.9375rem; }
+.name { font: 400 1.375rem/1.2 var(--serif); overflow-wrap: anywhere; }
+.meta { margin-top: 6px; color: var(--muted); font-size: 0.875rem; overflow-wrap: anywhere; }
+
+@media (max-width: 900px) {
+  .chapter { grid-template-columns: minmax(0, 1fr); padding-top: 56px; }
+  .chapterHead { position: static; }
+  .number { font-size: 2.75rem; }
+  .jump { top: 84px; }
+}
+@media (max-width: 520px) {
+  .cards { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
+  .body { padding: 12px 12px 14px; }
+  .name { font-size: 1.125rem; }
+  .places { left: 8px; top: 8px; padding: 3px 10px; font-size: 0.75rem; }
+}

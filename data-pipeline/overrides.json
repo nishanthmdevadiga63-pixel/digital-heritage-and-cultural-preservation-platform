@@ -1,0 +1,77 @@
+{
+  "Badami cave temples": {
+    "visit": {
+      "hours": "6:00 AM to 6:00 PM, all days",
+      "note": "Entry ₹40 for Indian visitors and ₹600 for foreign visitors, as listed by Karnataka Tourism (page reviewed 26 November 2026). Confirm at the ticket counter.",
+      "verified": true,
+      "source": {
+        "title": "Karnataka Tourism: Badami",
+        "url": "https://karnatakatourism.org/en/destinations/badami/",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  "Bengaluru Palace": {
+    "visit": {
+      "hours": "10:00 AM to 5:30 PM; last entry 5:00 PM",
+      "note": "Entry ₹240 for Indian visitors and ₹460 for foreign visitors, as listed by Karnataka Tourism (page reviewed 26 November 2026). Closing days are not stated.",
+      "verified": true,
+      "source": {
+        "title": "Karnataka Tourism: Bangalore Palace",
+        "url": "https://karnatakatourism.org/en/attractions/bangalore-palace/",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  "Daria Daulat Bagh": {
+    "visit": {
+      "hours": "8:30 AM to 5:30 PM",
+      "note": "Karnataka Tourism's Srirangapatna guide says the palace is closed on Fridays, while another of its pages lists it as open every day. Check before visiting on a Friday.",
+      "verified": false,
+      "source": {
+        "title": "Karnataka Tourism: Srirangapatna",
+        "url": "https://karnatakatourism.org/en/destinations/srirangapatna/",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  "Mysore Palace": {
+    "visit": {
+      "hours": "10:00 AM to 5:30 PM, every day",
+      "note": "Entry ₹100 per adult, as listed on the Mysore Palace Board's official tickets page. The palace is closed on some dates; the official site publishes the list.",
+      "verified": true,
+      "source": {
+        "title": "Mysore Palace Board: Tickets",
+        "url": "https://mysorepalace.karnataka.gov.in/tickets.html",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  "Ibrahim Rauza": {
+    "period": "1627"
+  },
+  "Hampi": {
+    "period": "1336"
+  },
+  "Vidhana Soudha": {
+    "period": "1956"
+  },
+  "Maski": {
+    "period": null
+  },
+  "Sannati": {
+    "period": "3rd century BCE"
+  },
+  "Kollur Mookambika Temple": {
+    "period": null
+  },
+  "Biligiriranga Hills": {
+    "period": null
+  },
+  "St. Mary's Islands": {
+    "period": null
+  },
+  "Baba Budangiri": {
+    "period": null
+  }
+}

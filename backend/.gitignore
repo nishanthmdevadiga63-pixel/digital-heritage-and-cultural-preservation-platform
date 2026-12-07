@@ -1,0 +1,4 @@
+target/
+.env
+*.log
+http-client.private.env.json

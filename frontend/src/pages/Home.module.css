@@ -1,0 +1,101 @@
+/* Full-screen hero: photographs crossfade under a scrim */
+.hero { position: relative; display: flex; flex-direction: column; justify-content: flex-end; min-height: max(640px, 100svh); padding: 140px 0 72px; color: #fff; overflow: hidden; background: var(--night); }
+.heroPlaceholder { min-height: max(640px, 100svh); background: var(--night); }
+.slides { position: absolute; inset: 0; }
+.slides img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transform: scale(1.06); transition: opacity 1.4s var(--ease-out), transform 9s linear; }
+.slides img.on { opacity: 1; transform: scale(1); }
+.slides::after { content: ''; position: absolute; inset: 0; background: linear-gradient(rgb(0 0 0 / 0.45), transparent 22%), linear-gradient(90deg, rgb(0 0 0 / 0.74), rgb(0 0 0 / 0.38) 48%, rgb(0 0 0 / 0.1) 75%), linear-gradient(transparent 50%, rgb(0 0 0 / 0.7)); }
+.heroBody { position: relative; flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+.heroBody h1 { margin: 10px 0 18px; max-width: 12ch; font-size: clamp(3rem, 6.2vw, 5.25rem); line-height: 1.02; }
+.lede { max-width: 44ch; margin-bottom: 30px; color: rgb(255 255 255 / 0.88); font-size: clamp(1.0625rem, 1.4vw, 1.25rem); }
+.heroFoot { position: relative; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px; margin-top: 40px; }
+.kinds { display: flex; flex-wrap: wrap; gap: 6px 26px; }
+.kinds button { padding: 6px 0; border: 0; border-bottom: 2px solid transparent; background: none; color: rgb(255 255 255 / 0.78); font-weight: 500; font-size: 1.0625rem; cursor: pointer; transition: color 0.2s, border-color 0.2s; }
+.kinds button:hover { color: #fff; }
+.kinds button[aria-selected='true'] { color: #fff; border-bottom-color: var(--turmeric); }
+.caption { width: min(100%, 380px); padding: 22px 22px 16px; }
+.captionTitle { font: 400 1.75rem/1.15 var(--serif); }
+.captionText { margin-top: 4px; color: rgb(255 255 255 / 0.85); font-size: 0.9375rem; }
+.captionRow { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 18px; }
+.captionRow :global(.buttonGhost) { min-height: 42px; padding: 8px 20px; }
+.arrows { display: flex; gap: 8px; }
+.credit { margin-top: 12px; color: rgb(255 255 255 / 0.6); font-size: 0.75rem; }
+
+/* Search, lifted over the hero's lower edge */
+.search { position: relative; z-index: 2; display: flex; align-items: center; gap: 12px; margin-top: -34px; padding: 8px 8px 8px 24px; border-radius: var(--pill); background: #fff; box-shadow: var(--shadow-lift); }
+.search svg { flex: none; width: 20px; height: 20px; fill: none; stroke: var(--muted); stroke-width: 1.8; stroke-linecap: round; }
+.search input { flex: 1; min-width: 0; height: 52px; border: 0; background: transparent; font-size: 1.0625rem; outline: none; }
+.search input::placeholder { color: var(--muted); }
+.search:focus-within { outline: 2px solid var(--laterite); outline-offset: 3px; }
+
+/* Journeys: tall photo cards, one per dynasty */
+.journeys { padding-top: 96px; }
+.journeyRow { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 20px; list-style: none; }
+.journey { position: relative; display: block; aspect-ratio: 3 / 4.4; overflow: hidden; border-radius: var(--radius); color: #fff; text-decoration: none; background: var(--limestone-deep); box-shadow: var(--shadow); transition: transform 0.4s var(--ease-out), box-shadow 0.4s var(--ease-out); }
+.journey:hover { transform: translateY(-4px); box-shadow: var(--shadow-lift); }
+.journey img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.8s var(--ease-out); }
+.journey:hover img { transform: scale(1.05); }
+.journey::after { content: ''; position: absolute; inset: 30% 0 0; background: linear-gradient(transparent, rgb(0 0 0 / 0.8)); }
+.journeyText { position: absolute; inset: auto 0 0; z-index: 1; display: grid; gap: 4px; padding: 20px; }
+.journeyTitle { font: 400 1.5rem/1.15 var(--serif); }
+.journeyMeta { color: rgb(255 255 255 / 0.78); font-size: 0.875rem; }
+.journeyMeta:first-child { color: var(--turmeric); }
+
+/* The collection in numbers: the one dark band */
+.numbers { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; margin-top: 96px; padding: 48px clamp(24px, 4vw, 56px); border-radius: calc(var(--radius) * 1.4); background: var(--night); color: #fff; }
+.numbers div { display: grid; gap: 4px; }
+.numbers div + div { padding-left: 24px; border-left: 1px solid rgb(255 255 255 / 0.14); }
+.numbers strong { font: 400 clamp(2.5rem, 4.4vw, 3.75rem)/1 var(--serif); color: var(--turmeric); font-variant-numeric: lining-nums; }
+.numbers span { color: rgb(255 255 255 / 0.72); }
+
+/* One large rounded feature */
+.featureWrap { padding-top: 96px; }
+.feature { position: relative; display: flex; align-items: flex-end; min-height: clamp(420px, 46vw, 600px); overflow: hidden; border-radius: calc(var(--radius) * 1.4); color: #fff; text-decoration: none; background: var(--night); }
+.feature img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s var(--ease-out); }
+.feature:hover img { transform: scale(1.03); }
+.feature::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgb(0 0 0 / 0.66), transparent 70%); }
+.featureText { position: relative; z-index: 1; display: grid; justify-items: start; gap: 10px; max-width: 560px; padding: clamp(28px, 4vw, 56px); }
+.featureTitle { font: 400 clamp(2.25rem, 4vw, 3.5rem)/1.05 var(--serif); }
+.featureLine { margin-bottom: 14px; color: rgb(255 255 255 / 0.86); font-size: 1.0625rem; }
+
+/* District map and near-you panels */
+.panels { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 24px; padding-top: 96px; }
+.panel { display: grid; grid-template-columns: minmax(0, 1fr) minmax(180px, 260px); gap: 24px; align-items: center; padding: clamp(26px, 3.4vw, 44px); border-radius: calc(var(--radius) * 1.4); background: var(--limestone); }
+.panel h2 { font-size: clamp(1.75rem, 2.6vw, 2.25rem); }
+.panel p { margin: 8px 0 20px; color: var(--muted); }
+.nearPanel { grid-template-columns: minmax(0, 1fr); align-content: start; }
+.nearPanel p { margin-bottom: 0; }
+.mapBox { width: 100%; max-width: 260px; justify-self: center; }
+.districtChips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; list-style: none; }
+.districtChips a { display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: var(--pill); background: #fff; font-weight: 500; font-size: 0.9375rem; text-decoration: none; transition: background-color 0.2s, color 0.2s; }
+.districtChips a span { color: var(--muted); font-size: 0.8125rem; font-variant-numeric: tabular-nums; }
+.districtChips a:hover { background: var(--ink); color: #fff; }
+.districtChips a:hover span { color: rgb(255 255 255 / 0.7); }
+
+/* Closing photo panel */
+.closeWrap { padding-top: 96px; }
+.close { position: relative; overflow: hidden; border-radius: calc(var(--radius) * 1.4); color: #fff; background: var(--night); }
+.close img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.close::after { content: ''; position: absolute; inset: 0; background: rgb(10 12 14 / 0.58); }
+.closeText { position: relative; z-index: 1; display: grid; justify-items: center; gap: 12px; padding: clamp(56px, 8vw, 104px) 24px; text-align: center; }
+.closeText h2 { font-size: clamp(2.5rem, 5vw, 4rem); }
+.closeText p { color: rgb(255 255 255 / 0.85); font-size: 1.125rem; }
+.closeActions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 12px; }
+
+@media (max-width: 1100px) {
+  .journeyRow { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .journeyRow li:nth-child(n + 4) { display: none; }
+  .panels { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 760px) {
+  .hero { padding-top: 120px; }
+  .heroFoot { flex-direction: column; align-items: stretch; }
+  .caption { width: 100%; }
+  .journeyRow { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .journeyRow li:nth-child(n + 3) { display: none; }
+  .numbers { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .numbers div:nth-child(3) { padding-left: 0; border-left: 0; }
+  .panel { grid-template-columns: minmax(0, 1fr); }
+  .search { margin-top: -28px; padding-left: 18px; }
+  .search :global(.button) { padding-inline: 18px; }
+}

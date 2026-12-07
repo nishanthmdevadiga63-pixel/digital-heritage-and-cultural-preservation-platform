@@ -1,0 +1,17 @@
+.list { display: flex; flex-wrap: wrap; border-bottom: 2px solid var(--schist); }
+.list button {
+  margin-bottom: -2px;
+  padding: 9px 22px 12px;
+  border: 2px solid transparent;
+  border-top-width: 5px;
+  border-bottom: 0;
+  background: transparent;
+  color: var(--schist);
+  font: 600 1.0625rem var(--display);
+  cursor: pointer;
+}
+.list button:hover { color: var(--kumkum); }
+.list button[aria-selected='true'] { border-color: var(--schist); border-top-color: var(--kumkum); background: var(--panel); color: var(--kumkum); }
+@media (max-width: 640px) { .list button { flex: 1 1 auto; padding-inline: 12px; } }
+.panel { background: var(--panel); border: 2px solid var(--schist); border-top: 0; outline-offset: -3px; animation: show 0.3s var(--ease-out); }
+@keyframes show { from { opacity: 0.4; } }

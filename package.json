@@ -1,0 +1,10 @@
+{
+  "name": "karnataka-heritage",
+  "private": true,
+  "description": "Runs the website's commands from the project root. The API lives in backend/ (Maven).",
+  "scripts": {
+    "dev": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "snapshot": "npm --prefix frontend run snapshot"
+  }
+}

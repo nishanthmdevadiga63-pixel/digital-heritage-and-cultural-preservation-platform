@@ -1,0 +1,30 @@
+.tile { display: flex; flex-direction: column; gap: 14px; min-width: 0; text-decoration: none; color: var(--ink); }
+.frame { position: relative; display: block; aspect-ratio: 4 / 3; overflow: hidden; border-radius: var(--radius); background: var(--limestone-deep); }
+.frame img, .portrait img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.8s var(--ease-out); }
+.tile:hover .frame img, .portrait:hover img { transform: scale(1.04); }
+.text { display: grid; gap: 2px; padding: 0 2px; }
+.tile .title { font-size: 1.3125rem; line-height: 1.25; transition: color 0.2s var(--ease-out); }
+.tile:hover .title { color: var(--laterite); }
+.tile .detail { color: var(--muted); font-size: 0.9375rem; }
+
+.badges { position: absolute; top: 12px; left: 12px; display: flex; gap: 6px; }
+.badges span { padding: 4px 12px; border-radius: var(--pill); background: rgb(255 255 255 / 0.92); color: var(--ink); font: 600 0.8125rem/1.4 var(--sans); }
+
+.portrait {
+  position: relative;
+  display: block;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--limestone-deep);
+  color: #fff;
+  text-decoration: none;
+  box-shadow: var(--shadow);
+  transition: box-shadow 0.4s var(--ease-out), transform 0.4s var(--ease-out);
+}
+.portrait:hover { transform: translateY(-4px); box-shadow: var(--shadow-lift); }
+.portrait::after { content: ''; position: absolute; inset: 35% 0 0; background: linear-gradient(transparent, rgb(0 0 0 / 0.78)); pointer-events: none; }
+.over { position: absolute; inset: auto 0 0; z-index: 1; display: grid; gap: 2px; padding: 22px; }
+.kn { color: var(--turmeric); font: 500 0.9375rem var(--sans); }
+.portrait .title { font-size: 1.625rem; line-height: 1.15; }
+.portrait .detail { color: rgb(255 255 255 / 0.82); font-size: 0.9375rem; }

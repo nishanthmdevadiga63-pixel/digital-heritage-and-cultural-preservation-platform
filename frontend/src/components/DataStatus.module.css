@@ -1,0 +1,21 @@
+.bar {
+  position: fixed;
+  left: 50%;
+  bottom: 20px;
+  z-index: 1200;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 18px;
+  width: min(calc(100% - 32px), 640px);
+  padding: 12px 14px 12px 22px;
+  border-radius: var(--radius);
+  background: var(--ink);
+  color: #fff;
+  font-size: 0.9375rem;
+  box-shadow: var(--shadow-lift);
+  transform: translateX(-50%);
+  animation: rise 0.4s var(--ease-out);
+}
+.bar :global(.button) { min-height: 40px; padding: 8px 18px; }
+@keyframes rise { from { opacity: 0; transform: translate(-50%, 12px); } }

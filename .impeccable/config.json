@@ -1,0 +1,27 @@
+{
+  "hook": {
+    "enabled": true,
+    "limits": {
+      "maxFindings": 5,
+      "maxChars": 8000
+    }
+  },
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font",
+        "value": "kannada variable\",sans-serif",
+        "createdAt": "2026-12-05T17:12:08.897Z",
+        "reason": "Claude decided: social.html uses Anek Kannada Variable, the DESIGN.md display face; the font shorthand is mis-tokenized"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "kannada\",serif",
+        "createdAt": "2026-12-05T17:12:09.040Z",
+        "reason": "Claude decided: social.html uses Tiro Kannada, the DESIGN.md body face; the font shorthand is mis-tokenized"
+      }
+    ]
+  }
+}

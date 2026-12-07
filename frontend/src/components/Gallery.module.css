@@ -1,0 +1,14 @@
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; list-style: none; }
+.grid li:first-child { grid-column: 1 / -1; }
+.grid li:first-child img { aspect-ratio: 16 / 9; }
+.grid button { display: block; width: 100%; padding: 0; border: 0; border-radius: var(--radius); overflow: hidden; background: none; cursor: zoom-in; }
+.grid img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: var(--limestone-deep); transition: transform 0.8s var(--ease-out); }
+.grid button:hover img { transform: scale(1.03); }
+.grid figcaption { margin-top: 8px; color: var(--muted); font-size: 0.8125rem; overflow-wrap: anywhere; }
+.viewer { margin: auto; width: min(1100px, 94vw); max-height: 94vh; padding: 16px; border: 0; border-radius: var(--radius); background: var(--night); color: #fff; }
+.viewer::backdrop { background: rgb(10 12 14 / 0.86); backdrop-filter: blur(6px); }
+.viewer img { width: 100%; max-height: 72vh; object-fit: contain; border-radius: var(--radius-sm); }
+.viewer p { margin: 12px 4px; color: rgb(255 255 255 / 0.75); font-size: 0.875rem; overflow-wrap: anywhere; }
+.viewer a { color: inherit; }
+.controls { display: flex; flex-wrap: wrap; gap: 10px; padding: 0 4px 4px; }
+@media (max-width: 640px) { .grid { grid-template-columns: minmax(0, 1fr); } }

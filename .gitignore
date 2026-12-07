@@ -1,0 +1,23 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Build output and dependencies
+node_modules/
+dist/
+target/
+
+# Logs and caches
+*.log
+__pycache__/
+.vite/
+
+# Local tool state
+.impeccable/review/
+.impeccable/config.local.json
+.impeccable/hook.cache.json
+
+# Screenshots of other websites, used only as local design references
+.impeccable/reference/
+.impeccable/mocks/

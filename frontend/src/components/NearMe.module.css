@@ -1,0 +1,14 @@
+.controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 20px; }
+.controls svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.6; }
+.select { display: inline-flex; align-items: center; gap: 10px; color: var(--muted); font-size: 0.9375rem; }
+.select select { min-height: 46px; padding: 0 38px 0 16px; border: 1px solid var(--line); border-radius: var(--pill); background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2 4l4 4 4-4' fill='none' stroke='%2316181a' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 14px center / 12px; color: var(--ink); font-weight: 500; appearance: none; cursor: pointer; }
+.result { margin-top: 18px; }
+.result > p { color: var(--muted); font-size: 0.9375rem; }
+.result ol { list-style: none; margin-top: 10px; display: grid; gap: 8px; }
+.result li { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 16px; border-radius: var(--radius-sm); background: #fff; }
+.result a { display: block; min-width: 0; text-decoration: none; }
+.result a strong { display: block; font: 400 1.125rem/1.25 var(--serif); }
+.result a span { color: var(--muted); font-size: 0.875rem; }
+.result a:hover strong { color: var(--laterite); }
+.km { flex: none; padding: 4px 12px; border-radius: var(--pill); background: var(--limestone); font-weight: 600; font-size: 0.875rem; font-variant-numeric: tabular-nums; }
+.hint { margin-top: 12px; color: var(--muted); font-size: 0.8125rem !important; }

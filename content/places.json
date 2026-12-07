@@ -1,0 +1,305 @@
+{
+  "collected": "2026-11-28",
+  "places": [
+    {
+      "id": "mysore-palace",
+      "name": "Mysore Palace",
+      "nameKn": "ಮೈಸೂರು ಅರಮನೆ",
+      "type": "Palace",
+      "district": "Mysuru",
+      "districtKn": "ಮೈಸೂರು",
+      "summary": "Royal residence of the Wadiyar dynasty and seat of the Kingdom of Mysore, rebuilt between 1897 and 1912.",
+      "history": [
+        {
+          "when": "14th century",
+          "text": "The land was recorded as the site of a small fort."
+        },
+        {
+          "when": "1638",
+          "text": "The first recorded mention of a palace on this site."
+        },
+        {
+          "when": "1897",
+          "text": "The present building was commissioned after a fire destroyed the earlier palace."
+        },
+        {
+          "when": "1912",
+          "text": "Construction of the present palace was completed."
+        },
+        {
+          "when": "1998",
+          "text": "The Karnataka government passed an Act to acquire the palace. The Act was challenged in court and the dispute continues."
+        }
+      ],
+      "architecture": "Indo-Saracenic design attributed to Henry Irwin, built chiefly of granite, with a five-storey central tower under a gilded dome.",
+      "visit": {
+        "hours": "Commonly listed as 10:00 AM to 5:30 PM daily",
+        "verified": false,
+        "note": "Ticket prices differ between sources, so confirm them at the counter."
+      },
+      "teamVisit": null,
+      "coordinates": {
+        "lat": 12.30389,
+        "lon": 76.65444
+      },
+      "condition": {
+        "status": "not_recorded",
+        "observations": []
+      },
+      "images": [
+        {
+          "file": "mysore-palace-1.jpg",
+          "author": "Whistleraja",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Mysore_Palace_-_Amba_Vilas_Palace.jpg"
+        },
+        {
+          "file": "mysore-palace-2.jpg",
+          "author": "Pavanaja",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Mysore_Palace_WLM_2022_India_18.jpg"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia: Mysore Palace",
+          "url": "https://en.wikipedia.org/wiki/Mysore_Palace",
+          "licence": "CC BY-SA 4.0",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "culture": [
+        "The Mysore Dasara festival has been held on the palace grounds every year since the early 19th century, ending with an elephant procession on Vijayadashami.",
+        "The name Amba Vilas refers to the goddess Durga, who in local legend defeated the demon Mahishasura on the nearby Chamundi Hills."
+      ]
+    },
+    {
+      "id": "srirangapatna-fort",
+      "name": "Srirangapatna Fort",
+      "nameKn": "ಶ್ರೀರಂಗಪಟ್ಟಣ ಕೋಟೆ",
+      "type": "Fort",
+      "district": "Mandya",
+      "districtKn": "ಮಂಡ್ಯ",
+      "summary": "River fort of the historical capital of the Kingdom of Mysore, strengthened under Haider Ali and Tipu Sultan.",
+      "history": [
+        {
+          "when": "1454",
+          "text": "The fort is believed to have been built by Timmanna Nayaka under the Vijayanagara Empire."
+        },
+        {
+          "when": "1495",
+          "text": "The Wodeyars overpowered the Vijayanagara rulers. The Wodeyars later made the fort the seat of their rule."
+        },
+        {
+          "when": "1782",
+          "text": "Tipu Sultan took control and added fortifications."
+        },
+        {
+          "when": "1799",
+          "text": "British East India Company forces took the fort on 4 May."
+        }
+      ],
+      "architecture": "The Kaveri river protects the fort. It has seven outlets and two dungeons, and holds the Ranganathaswamy Temple and the Juma Masjid.",
+      "visit": {
+        "hours": null,
+        "verified": false,
+        "note": "Opening hours not yet sourced."
+      },
+      "teamVisit": {
+        "date": "2026-11-14",
+        "time": "16:20",
+        "lat": 12.419168,
+        "lon": 76.693897,
+        "photo": "team-srirangapatna.jpg"
+      },
+      "coordinates": {
+        "lat": 12.425,
+        "lon": 76.676
+      },
+      "condition": {
+        "status": "not_recorded",
+        "observations": []
+      },
+      "images": [
+        {
+          "file": "srirangapatna-fort-1.jpg",
+          "author": "ChinyaSuhail",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Delhi_Gate,_Srirangapatna.jpg"
+        },
+        {
+          "file": "srirangapatna-fort-2.jpg",
+          "author": "Chitra sivakumar",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Srirangapatnam_Fort_5.JPG"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia: Tipu Sultan Fort",
+          "url": "https://en.wikipedia.org/wiki/Tipu_Sultan_Fort",
+          "licence": "CC BY-SA 4.0",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "culture": [
+        "The Ranganathaswamy Temple stands in the open ground on the western side of the fort.",
+        "The Juma Masjid, built by Tipu Sultan in Indo-Islamic style, is one of the major mosques inside the fort.",
+        "Several structures here, including the dungeons, the Juma Masjid and the temple, are protected monuments under the Archaeological Survey of India."
+      ]
+    },
+    {
+      "id": "chamundi-betta",
+      "name": "Chamundi Betta",
+      "nameKn": "ಚಾಮುಂಡಿ ಬೆಟ್ಟ",
+      "type": "Hill temple",
+      "district": "Mysuru",
+      "districtKn": "ಮೈಸೂರು",
+      "summary": "Sacred hill above Mysuru, crowned by the Chamundeshwari Temple and reached by a stone stairway of over a thousand steps.",
+      "history": [
+        {
+          "when": "1659",
+          "text": "Dodda Devaraja Wodeyar built the stone stairway of more than a thousand steps to the summit."
+        },
+        {
+          "when": "1827",
+          "text": "The Chamundeshwari Temple was renovated in the time of Krishnaraja Wodeyar III."
+        },
+        {
+          "when": "2011",
+          "text": "Fifty hectares of the hills were declared a divine forest (Daivivana) to strengthen conservation."
+        }
+      ],
+      "architecture": "A quadrangular temple with a tall gopura. A monolithic black granite Nandi stands about halfway up the hill.",
+      "visit": {
+        "hours": "Published timings differ between sources",
+        "verified": false,
+        "note": "Confirm with the temple before visiting."
+      },
+      "teamVisit": {
+        "date": "2026-11-14",
+        "time": "09:15",
+        "lat": 12.272474,
+        "lon": 76.670611,
+        "photo": "team-chamundi.jpg"
+      },
+      "coordinates": {
+        "lat": 12.273,
+        "lon": 76.67
+      },
+      "condition": {
+        "status": "not_recorded",
+        "observations": []
+      },
+      "images": [
+        {
+          "file": "chamundi-betta-1.jpg",
+          "author": "Arun Mohan",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Chamundeshwari_Temple,_Mysuru,_Karnataka,_India_Temple.jpg"
+        },
+        {
+          "file": "chamundi-betta-2.jpg",
+          "author": "Sanjay Acharya",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Chamundeshwari_Temple.jpg"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia: Chamundi Hills",
+          "url": "https://en.wikipedia.org/wiki/Chamundi_Hills",
+          "licence": "CC BY-SA 4.0",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "culture": [
+        "In legend, the goddess Chamundeshwari killed the demon Mahishasura. The old name of Mysuru, Mahishooru, comes from this story.",
+        "The Mahabaleshvara Temple on the hill is older than the Chamundeshwari Temple and remains a place of pilgrimage.",
+        "During the Dasara procession, an idol of Chamundeshwari is carried in the golden howdah."
+      ],
+      "environment": "The hill is a reserve forest with recorded bird, butterfly and mammal life. Plastic waste and visitor pressure are reported concerns."
+    },
+    {
+      "id": "shivagange-betta",
+      "name": "Shivagange Betta",
+      "nameKn": "ಶಿವಗಂಗೆ ಬೆಟ್ಟ",
+      "type": "Hill",
+      "district": "Bengaluru Rural",
+      "districtKn": "ಬೆಂಗಳೂರು ಗ್ರಾಮಾಂತರ",
+      "districtConflict": "Wikipedia gives Bengaluru Rural; the team's GPS stamp and presentation give Tumakuru.",
+      "summary": "A pilgrimage hill shaped like a shivalinga, with cave temples, hilltop shrines and old fortifications.",
+      "history": [
+        {
+          "when": "Before the 12th century",
+          "text": "The hill was an important Jain site, according to inscriptions and local tradition."
+        },
+        {
+          "when": "1131",
+          "text": "Hoysala queen Shantala Devi is believed to have undertaken the Jain rite of Sallekhana here."
+        },
+        {
+          "when": "16th century",
+          "text": "Shivappa Nayaka fortified the hill. Magadi Kempegowda later improved the fortifications, which now lie in ruins."
+        }
+      ],
+      "architecture": "Gavi Gangadhareshwara cave temple, pillared mantapas with yali carvings and a Nandi on a rock near the summit.",
+      "visit": {
+        "hours": null,
+        "verified": false,
+        "note": "Sources disagree on timings and fee. The climb is steep near the top."
+      },
+      "teamVisit": {
+        "date": "2026-11-07",
+        "time": "09:21",
+        "lat": 13.169243,
+        "lon": 77.222937,
+        "photo": "team-shivagange.jpg"
+      },
+      "coordinates": {
+        "lat": 13.1697,
+        "lon": 77.22265
+      },
+      "condition": {
+        "status": "not_recorded",
+        "observations": []
+      },
+      "images": [
+        {
+          "file": "shivagange-betta-1.jpg",
+          "author": "Manjeshpv",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Shivagange_From_Foot_Hills.JPG"
+        },
+        {
+          "file": "shivagange-betta-2.jpg",
+          "author": "Dineshkannambadi",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Open_mantapa_with_Yali_pillars_on_Shivagange_hill_beside_the_Gavi_Gangadhareshwara_temple.jpg"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia: Shivagange",
+          "url": "https://en.wikipedia.org/wiki/Shivagange",
+          "licence": "CC BY-SA 4.0",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "culture": [
+        "The hill is called Dakshina Kashi, the Kashi of the South, and the climb is treated as a pilgrimage.",
+        "A month-long cattle fair is held around January, during Sankranti.",
+        "Devotees believe that ghee offered to the Shivalinga in the Gavi Gangadhareshwara temple turns into butter."
+      ],
+      "environment": "The river Kumudvathi rises in these hills. It has dwindled, and efforts to revive it are reported."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-28T00:00:00Z",
+  "title": "Design System: Digital Heritage Preservation Platform",
+  "extensions": {
+    "colorMeta": {
+      "schist": { "role": "primary", "displayName": "Schist", "canonical": "#1f2d2b" },
+      "soapstone": { "role": "neutral", "displayName": "Soapstone", "canonical": "#c9d1c7" },
+      "kumkum": { "role": "secondary", "displayName": "Kumkum", "canonical": "#a50f3c" },
+      "turmeric": { "role": "tertiary", "displayName": "Turmeric", "canonical": "#f0b323" }
+    },
+    "shadows": [],
+    "motion": [{ "name": "ease-out", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Niche photograph brightening on hover." }],
+    "breakpoints": [{ "name": "sm", "value": "640px" }, { "name": "md", "value": "900px" }, { "name": "lg", "value": "1100px" }]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Actions.",
+      "html": "<button class=\"ds-btn\">Get directions</button>",
+      "css": ".ds-btn{border:0;background:#a50f3c;color:#fff;font:700 17px 'Anek Kannada Variable',sans-serif;padding:13px 28px;cursor:pointer}.ds-btn:hover{background:#15201f}.ds-btn:focus-visible{outline:3px solid #a50f3c;outline-offset:3px}"
+    },
+    {
+      "name": "Section Band",
+      "kind": "custom",
+      "refersTo": "section-band",
+      "description": "Heading strip for each reading section.",
+      "html": "<h2 class=\"ds-band\">History</h2>",
+      "css": ".ds-band{margin:0;background:#1f2d2b;color:#f4f6f0;padding:12px 40px;font:700 25px 'Anek Kannada Variable',sans-serif}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Temple Friezes",
+    "overview": "Pages are built from horizontal bands: dark carved stone, pale soapstone and line-drawn mouldings. Each band holds one subject.",
+    "keyCharacteristics": ["Stacked bands, square edges, no shadows", "Two line-drawn mouldings", "Arched photo niches", "Large Kannada names"],
+    "rules": [{ "name": "The Dark Ground Rule", "body": "Turmeric text appears only on schist.", "section": "colors" }],
+    "dos": ["Do state status with shape and words, never colour alone.", "Do show missing data as a visible empty slot.", "Do credit every photograph where it appears at reading size."],
+    "donts": ["Don't add shadows, rounded cards or gradients.", "Don't put ornament inside the reading text.", "Don't invent condition ratings, observations or survey results."]
+  }
+}

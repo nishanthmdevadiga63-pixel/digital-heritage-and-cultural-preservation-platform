@@ -1,0 +1,13 @@
+{
+  "name": "Digital Heritage Preservation Platform",
+  "short_name": "Karnataka Heritage",
+  "description": "History, culture, condition and location of historical places across Karnataka.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#c9d1c7",
+  "theme_color": "#1f2d2b",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
