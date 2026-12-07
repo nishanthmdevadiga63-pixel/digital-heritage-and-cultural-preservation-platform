@@ -316,6 +316,12 @@ class ApiIntegrationTest {
         mvc.perform(get("/api/admin/insights").header("Authorization", "Bearer " + token)).andExpect(status().isOk())
                 .andExpect(jsonPath("$.visits.today").value(org.hamcrest.Matchers.greaterThanOrEqualTo(1)))
                 .andExpect(jsonPath("$.mostViewedPlaces[0].id").value("hampi"))
+                // Thirty days, oldest first, with quiet days given as zero.
+                .andExpect(jsonPath("$.visitsByDay.length()").value(30))
+                .andExpect(jsonPath("$.visitsByDay[29].count").value(org.hamcrest.Matchers.greaterThanOrEqualTo(1)))
+                .andExpect(jsonPath("$.joinsByDay.length()").value(30))
+                .andExpect(jsonPath("$.viewsByDistrict").isArray())
+                .andExpect(jsonPath("$.surveys.total").isNumber())
                 // Counts only: no member's name or number is ever listed.
                 .andExpect(jsonPath("$..phone").isEmpty());
     }

@@ -1,0 +1,131 @@
+/* Admin insights: a working page. Quiet grounds, one accent (laterite) for data, ink for every number. */
+
+.head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 32px; }
+.head h1 { margin-bottom: 10px; font-size: clamp(2.75rem, 5vw, 4rem); }
+.lede { max-width: 58ch; color: var(--muted); font-size: 1.0625rem; }
+.lede strong { color: var(--ink); font-weight: 600; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
+.updated { color: var(--muted); font-size: 0.9375rem; font-variant-numeric: tabular-nums; }
+.actionError { flex-basis: 100%; color: var(--laterite-deep); font-size: 0.9375rem; text-align: right; }
+
+/* In-page index */
+.jump { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 28px; padding-bottom: 20px; border-bottom: 1px solid var(--line); list-style: none; }
+.jump a {
+  display: inline-block; padding: 6px 14px; border-radius: var(--pill); background: var(--limestone);
+  color: var(--ink-soft); font-size: 0.9375rem; text-decoration: none; transition: background 0.2s var(--ease-out);
+}
+.jump a:hover { background: var(--limestone-deep); color: var(--ink); }
+
+/* The four numbers that matter most, in one strip */
+.summary {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 32px;
+  border: 1px solid var(--line); border-radius: var(--radius); background: var(--white);
+}
+.summary > div { padding: 22px 24px 24px; }
+.summary > div + div { border-left: 1px solid var(--line); }
+.summary dt { color: var(--muted); font-size: 0.9375rem; }
+.summary dd { margin-top: 2px; }
+.big { display: block; font: 400 clamp(2.25rem, 3.4vw, 3rem)/1.05 var(--serif); font-variant-numeric: tabular-nums; }
+.context { display: block; margin-top: 8px; color: var(--ink-soft); font-size: 0.9375rem; line-height: 1.4; }
+.up, .down, .flat { font-weight: 600; }
+.up { color: #1d6b45; }
+.down { color: var(--laterite-deep); }
+.flat { color: var(--ink-soft); }
+
+/* Sections */
+.section { padding-top: 64px; scroll-margin-top: 96px; }
+.sectionHead { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 20px; margin-bottom: 20px; }
+.sectionHead h2 { font-size: clamp(1.75rem, 2.6vw, 2.25rem); }
+.sectionHead p { color: var(--muted); font-size: 0.9375rem; max-width: 60ch; }
+
+.split { display: grid; grid-template-columns: minmax(0, 2fr) minmax(240px, 1fr); gap: 20px; }
+.pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; margin-top: 20px; }
+.panel { padding: 24px clamp(20px, 2.4vw, 30px) 26px; border-radius: var(--radius); background: var(--limestone); }
+.panel h3 { font-size: 1.375rem; }
+.panelNote { margin-top: 4px; color: var(--muted); font-size: 0.9375rem; }
+
+/* Side figures next to a chart */
+.figures { display: grid; align-content: start; gap: 0; }
+.panel h3 + .figures { margin-top: 10px; }
+.figures > div { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--limestone-deep); }
+.figures > div:first-child { padding-top: 4px; }
+.figures > div:last-child { border-bottom: 0; }
+.figures dt { color: var(--ink-soft); }
+.figures dd { font: 400 1.75rem/1 var(--serif); font-variant-numeric: tabular-nums; }
+
+/* Daily column chart */
+.chart { margin: 0; }
+.chartTop { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; }
+.readout { min-height: 1.6em; color: var(--ink-soft); font-size: 0.9375rem; font-variant-numeric: tabular-nums; }
+.readout strong { color: var(--ink); font-weight: 600; }
+.plotWrap { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0 10px; margin-top: 18px; }
+.yAxis { display: flex; flex-direction: column; justify-content: space-between; height: 180px; color: var(--muted); font-size: 0.8125rem; line-height: 1; text-align: right; font-variant-numeric: tabular-nums; transform: translateY(-0.4em); }
+.plot {
+  position: relative; height: 180px; display: grid; align-items: end; gap: 3px; cursor: crosshair; touch-action: pan-y;
+  border-radius: 4px;
+  background:
+    linear-gradient(var(--limestone-deep), var(--limestone-deep)) 0 0 / 100% 1px no-repeat,
+    linear-gradient(var(--limestone-deep), var(--limestone-deep)) 0 50% / 100% 1px no-repeat;
+  border-bottom: 1px solid #c9c5bc;
+}
+.bar { position: relative; height: 100%; display: flex; align-items: flex-end; }
+.bar span {
+  display: block; width: 100%; min-height: 2px; border-radius: 4px 4px 0 0; background: var(--laterite);
+  transition: opacity 0.2s var(--ease-out), background 0.2s var(--ease-out);
+}
+.bar.zero span { background: #cfcac0; }
+.plot.hasActive .bar span { opacity: 0.38; }
+.plot.hasActive .bar.active span { opacity: 1; background: var(--laterite-deep); }
+.xAxis { grid-column: 2; display: flex; justify-content: space-between; margin-top: 8px; color: var(--muted); font-size: 0.8125rem; }
+
+/* Table view of a chart */
+.tableView { margin-top: 16px; font-size: 0.9375rem; }
+.tableView summary { width: fit-content; color: var(--ink-soft); cursor: pointer; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: #b9b6ae; }
+.tableView summary:hover { color: var(--ink); }
+.tableScroll { max-height: 260px; margin-top: 10px; overflow: auto; border-radius: var(--radius-sm); background: var(--white); }
+.tableView table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.tableView th, .tableView td { padding: 7px 14px; border-bottom: 1px solid var(--line); text-align: left; }
+.tableView th { position: sticky; top: 0; background: var(--white); color: var(--muted); font-weight: 500; }
+.tableView td:last-child, .tableView th:last-child { text-align: right; }
+
+/* Ranked lists */
+.ranked { display: grid; gap: 14px; margin-top: 18px; list-style: none; counter-reset: rank; }
+.ranked li { display: grid; grid-template-columns: 1.5em minmax(0, 1fr) auto; align-items: baseline; gap: 6px 10px; counter-increment: rank; }
+.ranked li::before { content: counter(rank); color: var(--muted); font-size: 0.875rem; font-variant-numeric: tabular-nums; }
+.rankName { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rankName a { text-decoration: none; }
+.rankName a:hover { text-decoration: underline; }
+.rankValue { font-weight: 600; font-variant-numeric: tabular-nums; }
+.rankValue small { margin-left: 6px; color: var(--muted); font-weight: 400; font-size: 0.875rem; }
+.rankBar { grid-column: 2 / -1; height: 6px; border-radius: var(--pill); background: var(--limestone-deep); overflow: hidden; }
+.rankBar span { display: block; height: 100%; border-radius: inherit; background: var(--laterite); }
+.empty { margin-top: 14px; color: var(--muted); }
+
+/* Share of a whole, said in words first */
+.meter { margin-top: 18px; }
+.meterText { display: flex; justify-content: space-between; gap: 12px; font-size: 0.9375rem; }
+.meterText strong { font-weight: 600; font-variant-numeric: tabular-nums; }
+.meterTrack { height: 10px; margin-top: 8px; border-radius: var(--pill); background: var(--limestone-deep); overflow: hidden; }
+.meterTrack span { display: block; height: 100%; border-radius: inherit; background: var(--ink); }
+
+.footnote { margin-top: 14px; color: var(--muted); font-size: 0.875rem; max-width: 70ch; }
+.status { margin-top: 32px; color: var(--muted); }
+.error { margin-top: 32px; color: var(--laterite-deep); }
+
+@media (max-width: 960px) {
+  .summary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .summary > div:nth-child(3) { border-left: 0; }
+  .summary > div:nth-child(n + 3) { border-top: 1px solid var(--line); }
+  .split { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 560px) {
+  .summary { grid-template-columns: minmax(0, 1fr); }
+  .summary > div + div { border-left: 0; border-top: 1px solid var(--line); }
+  .actions { width: 100%; }
+  .actionError { text-align: left; }
+  .plot { gap: 2px; }
+  .yAxis, .plot { height: 150px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bar span, .jump a { transition: none; }
+}

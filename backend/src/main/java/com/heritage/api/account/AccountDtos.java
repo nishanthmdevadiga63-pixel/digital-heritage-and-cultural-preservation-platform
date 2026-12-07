@@ -51,15 +51,25 @@ public final class AccountDtos {
     }
 
     /** Totals for the administrator. No names or numbers of members, only counts. */
-    public record Insights(MemberCounts members, VisitCounts visits, List<Count> membersByDistrict,
-            List<Count> mostViewedPlaces) {
+    public record Insights(MemberCounts members, VisitCounts visits, SurveyCounts surveys,
+            List<DayCount> visitsByDay, List<DayCount> joinsByDay, List<Count> membersByDistrict,
+            List<Count> mostViewedPlaces, List<Count> viewsByDistrict, List<Count> surveysByRespondent,
+            List<Count> surveysByPlace) {
     }
 
-    public record MemberCounts(int total, int profilesComplete, int joinedLast7Days, int signedInToday,
-            int signedInLast7Days) {
+    public record MemberCounts(int total, int profilesComplete, int joinedLast7Days, int joinedPrevious7Days,
+            int signedInToday, int signedInLast7Days, int districtsRepresented) {
     }
 
-    public record VisitCounts(long total, int today, int last7Days, int last30Days, long placeViews) {
+    public record VisitCounts(long total, int today, int last7Days, int previous7Days, int last30Days,
+            long placeViews, int placesViewed, int placesInCatalogue) {
+    }
+
+    public record SurveyCounts(long total, int last30Days, int placesCovered) {
+    }
+
+    /** One day's total, oldest first; days with nothing are given as zero, not left out. */
+    public record DayCount(String day, long count) {
     }
 
     public record Count(String id, String name, long count) {

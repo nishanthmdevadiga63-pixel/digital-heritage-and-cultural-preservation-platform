@@ -6,14 +6,14 @@ services:
     image: postgres:17-alpine
     environment:
       POSTGRES_DB: heritage
-      POSTGRES_USER: heritage
+      POSTGRES_USER: ${DB_USERNAME:-heritage}
       POSTGRES_PASSWORD: ${DB_PASSWORD:?Create backend/.env from .env.example first}
     ports:
       - "127.0.0.1:5440:5432"
     volumes:
       - db-data:/var/lib/postgresql/data
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U heritage -d heritage"]
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d heritage"]
       interval: 3s
       retries: 20
 
